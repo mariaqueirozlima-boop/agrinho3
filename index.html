@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Agro 2050</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <header class="topo">
+    <div class="logo">🌱 Cyber Agro 2050</div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#tecnologia">Tecnologia</a>
+      <a href="#equilibrio">Equilíbrio</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <span class="tag">Agro forte • Futuro sustentável</span>
+        <h1>Produzir mais, preservar melhor.</h1>
+        <p>
+          O futuro do campo une tecnologia, responsabilidade ambiental e respeito à natureza.
+          O objetivo é equilibrar produção de alimentos com conservação do solo, da água e da biodiversidade.
+        </p>
+        <button onclick="irParaQuiz()">Testar conhecimento</button>
+      </div>
+      <div class="card-central">
+        <div class="anel"></div>
+        <h2>2050</h2>
+        <p>Campo inteligente</p>
+      </div>
+    </section>
+
+    <section class="indicadores">
+      <article><strong data-count="95">0</strong><span>% de economia de água com irrigação inteligente</span></article>
+      <article><strong data-count="80">0</strong><span>% menos desperdício com sensores</span></article>
+      <article><strong data-count="70">0</strong><span>% mais controle ambiental no campo</span></article>
+    </section>
+
+    <section id="tecnologia" class="secao">
+      <h2>Tecnologias do agro sustentável</h2>
+      <div class="grid">
+        <article class="card"><h3>🚁 Drones</h3><p>Monitoram lavouras, identificam falhas, pragas e áreas que precisam de cuidado.</p></article>
+        <article class="card"><h3>💧 Irrigação inteligente</h3><p>Usa sensores para aplicar água somente quando o solo realmente precisa.</p></article>
+        <article class="card"><h3>🤖 Máquinas autônomas</h3><p>Ajudam na produção com mais precisão e menor impacto ambiental.</p></article>
+        <article class="card"><h3>☀️ Energia limpa</h3><p>Painéis solares e biogás reduzem gastos e diminuem a poluição.</p></article>
+      </div>
+    </section>
+
+    <section id="equilibrio" class="secao dupla">
+      <div>
+        <h2>Equilíbrio entre produção e meio ambiente</h2>
+        <p>
+          A agricultura moderna precisa produzir alimento para a população sem destruir os recursos naturais.
+          Práticas como rotação de culturas, plantio direto, proteção de nascentes, reflorestamento e uso consciente de defensivos
+          ajudam a manter o campo forte e saudável.
+        </p>
+      </div>
+      <div class="painel">
+        <p>🌾 Produção eficiente</p>
+        <p>🌳 Preservação ambiental</p>
+        <p>💧 Água protegida</p>
+        <p>👨‍🌾 Valorização do produtor</p>
+      </div>
+    </section>
+
+    <section id="quiz" class="secao quiz">
+      <h2>Quiz Cyber Agro</h2>
+      <p id="pergunta">Clique para começar o quiz.</p>
+      <div id="opcoes"></div>
+      <button onclick="comecarQuiz()">Começar / Reiniciar</button>
+      <h3 id="resultado"></h3>
+    </section>
+  </main>
+
+  <footer>
+    <p>Cyber Agro 2050 — Agro forte, futuro sustentável.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
